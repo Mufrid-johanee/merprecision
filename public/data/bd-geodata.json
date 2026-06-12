@@ -1,0 +1,50 @@
+{
+  "Dhaka": {
+    "Dhaka": ["Dhanmondi", "Gulshan", "Mirpur", "Uttara", "Mohammadpur"],
+    "Gazipur": ["Tongi", "Kaliakair", "Kapasia", "Sreepur"],
+    "Narayanganj": ["Bandar", "Sonargaon", "Araihazar", "Rupganj"],
+    "Narsingdi": ["Belabo", "Monohardi", "Palash", "Shibpur"]
+  },
+  "Chattogram": {
+    "Chattogram": ["Kotwali", "Panchlaish", "Patiya", "Sitakunda"],
+    "Cox's Bazar": ["Cox's Bazar Sadar", "Teknaf", "Ukhia", "Ramu"],
+    "Cumilla": ["Debidwar", "Laksam", "Chauddagram", "Homna"],
+    "Feni": ["Feni Sadar", "Sonagazi", "Parshuram", "Daganbhuiyan"]
+  },
+  "Rajshahi": {
+    "Rajshahi": ["Boalia", "Paba", "Charghat", "Bagha"],
+    "Bogura": ["Bogura Sadar", "Sherpur", "Dhunat", "Gabtali"],
+    "Pabna": ["Pabna Sadar", "Ishwardi", "Bera", "Santhia"],
+    "Naogaon": ["Naogaon Sadar", "Manda", "Atrai", "Raninagar"]
+  },
+  "Khulna": {
+    "Khulna": ["Khalishpur", "Daulatpur", "Batiaghata", "Dumuria"],
+    "Jessore": ["Jessore Sadar", "Sharsha", "Jhikargachha", "Manirampur"],
+    "Satkhira": ["Satkhira Sadar", "Debhata", "Kalaroa", "Tala"],
+    "Bagerhat": ["Bagerhat Sadar", "Mongla", "Rampal", "Morrelganj"]
+  },
+  "Barishal": {
+    "Barishal": ["Barishal Sadar", "Bakerganj", "Banaripara", "Gournadi"],
+    "Patuakhali": ["Patuakhali Sadar", "Kalapara", "Galachipa", "Baufal"],
+    "Bhola": ["Bhola Sadar", "Char Fasson", "Daulatkhan", "Lalmohan"],
+    "Pirojpur": ["Pirojpur Sadar", "Nazirpur", "Kawkhali", "Bhandaria"]
+  },
+  "Sylhet": {
+    "Sylhet": ["Sylhet Sadar", "Zindabazar", "Beanibazar", "Golapganj"],
+    "Moulvibazar": ["Moulvibazar Sadar", "Sreemangal", "Kamalganj", "Kulaura"],
+    "Habiganj": ["Habiganj Sadar", "Nabiganj", "Bahubal", "Lakhai"],
+    "Sunamganj": ["Sunamganj Sadar", "Chhatak", "Derai", "Tahirpur"]
+  },
+  "Rangpur": {
+    "Rangpur": ["Rangpur Sadar", "Badarganj", "Gangachara", "Pirgachha"],
+    "Dinajpur": ["Dinajpur Sadar", "Birganj", "Parbatipur", "Hakimpur"],
+    "Kurigram": ["Kurigram Sadar", "Ulipur", "Chilmari", "Rajarhat"],
+    "Lalmonirhat": ["Lalmonirhat Sadar", "Aditmari", "Hatibandha", "Patgram"]
+  },
+  "Mymensingh": {
+    "Mymensingh": ["Mymensingh Sadar", "Muktagachha", "Trishal", "Gafargaon"],
+    "Jamalpur": ["Jamalpur Sadar", "Melandaha", "Islampur", "Madarganj"],
+    "Netrokona": ["Netrokona Sadar", "Kendua", "Atpara", "Durgapur"],
+    "Sherpur": ["Sherpur Sadar", "Nakla", "Jhenaigati", "Sreebardi"]
+  }
+}

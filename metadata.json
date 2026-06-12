@@ -1,0 +1,6 @@
+{
+  "name": "MedPrecision",
+  "description": "A premium, secure, and HIPAA-compliant telemedicine platform with patient health tracking, physician queue scheduling, mock video consultation and diagnostic tools.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

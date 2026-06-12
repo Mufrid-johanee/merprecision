@@ -1,0 +1,16 @@
+[Unit]
+Description=MedPrecision Laravel Queue Worker
+After=network.target redis-server.service mysql.service
+
+[Service]
+User=www-data
+Group=www-data
+Restart=always
+RestartSec=5
+WorkingDirectory=/var/www/medprecision
+ExecStart=/usr/bin/php artisan queue:work redis --sleep=3 --tries=3 --max-time=3600
+StandardOutput=append:/var/log/medprecision-queue.log
+StandardError=append:/var/log/medprecision-queue.log
+
+[Install]
+WantedBy=multi-user.target
